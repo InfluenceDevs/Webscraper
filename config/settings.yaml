@@ -1,0 +1,9 @@
+# Scraper Settings
+concurrency: 5
+max_retries: 3
+timeout: 10
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+render_js: false
+domains_allowed:
+  - example.com
+  - testsite.org
